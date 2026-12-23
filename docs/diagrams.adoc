@@ -51,7 +51,7 @@ image::../images/bpmn to be.png[Автоматизированная отмен�
 
 Текущие связи между компонентами.
 
-image::../images/uml as is.png[Текущие связи между компонентами амбулаторного приёма, width=100%]
+image::../images/uml as is.png[Текущие связи между компонентами амбулаторного приёма, width=60%]
 
 . Регистратор xref:overview.adoc#a-01[A-01] вручную уведомляет пациента xref:overview.adoc#a-02[A-02] об отмене приёма. Схема не закрывает требования xref:requirements.adoc#fr-01[FR-01], xref:requirements.adoc#fr-02[FR-02], xref:requirements.adoc#fr-03[FR-03], xref:requirements.adoc#fr-04[FR-04], xref:requirements.adoc#fr-05[FR-05], xref:requirements.adoc#nfr-01[NFR-01], xref:requirements.adoc#nfr-02[NFR-02], xref:requirements.adoc#nfr-03[NFR-03], xref:requirements.adoc#nfr-04[NFR-04].
 
@@ -75,7 +75,7 @@ image::../images/uml to be.png[Целевые связи между компон
 
 == ER as-is информационной системы амбулаторного приёма
 
-image::../images/er as is.png[ER-диаграмма информационной системы амбулаторного приёма as-is, width=100%]
+image::../images/er as is.png[ER-диаграмма информационной системы амбулаторного приёма as-is, width=60%]
 
 . Врач. Связан с блоком «Приём» связью 1. Хранит сведения о врачах, проводящих приёмы. Используется для определения врача при отмене приёма; в исходных требованиях отдельное правило хранения этих данных не установлено.
 
@@ -89,7 +89,7 @@ image::../images/er as is.png[ER-диаграмма информационной
 
 == ER to-be информационной системы амбулаторного приёма
 
-image::../images/er to be.png[ER-диаграмма информационной системы амбулаторного приёма to-be, width=100%]
+image::../images/er to be.png[ER-диаграмма информационной системы амбулаторного приёма to-be, width=80%]
 
 . Врач. Связан с блоком «Приём» связью 1. Хранит сведения о врачах для формирования уведомлений. Обеспечивает выполнение требования xref:requirements.adoc#fr-03[FR-03].
 
