@@ -56,7 +56,7 @@ asciidoctor -D builds\docs docs\requirements.adoc docs\overview.adoc docs\diagra
 
 Copy-Item images\* builds\images -Recurse -Force
 ----
-Сгенерированные HTML-файлы будут помещены в каталог builds/.
+Сгенерированные HTML-файлы будут помещены в каталог `builds/.`
 
 == Связанные материалы
 
