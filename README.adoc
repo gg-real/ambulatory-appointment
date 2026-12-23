@@ -47,11 +47,8 @@
 
 [source,shell]
 ----
-asciidoctor -D build README.adoc
+asciidoctor -D builds\docs docs\requirements.adoc docs\overview.adoc docs\diagrams.adoc docs\interfaces.adoc docs\alternatives.adoc docs\pdlc.adoc
 ----
-
-Для сборки отдельных документов используются соответствующие
-исходные файлы `.adoc`.
 
 == Связанные материалы
 
