@@ -47,8 +47,16 @@
 
 [source,shell]
 ----
+New-Item -ItemType Directory -Force builds
+New-Item -ItemType Directory -Force builds\docs
+New-Item -ItemType Directory -Force builds\images
+
+asciidoctor -D builds README.adoc
 asciidoctor -D builds\docs docs\requirements.adoc docs\overview.adoc docs\diagrams.adoc docs\interfaces.adoc docs\alternatives.adoc docs\pdlc.adoc
+
+Copy-Item images\* builds\images -Recurse -Force
 ----
+Сгенерированные HTML-файлы будут помещены в каталог builds/.
 
 == Связанные материалы
 
